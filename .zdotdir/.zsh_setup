@@ -5,6 +5,8 @@ setopt HIST_IGNORE_SPACE
 setopt HIST_FIND_NO_DUPS
 setopt HIST_SAVE_NO_DUPS
 
+ssh-agent >> /dev/null
+
 # Neovim
 NVIM_CONFIG_DIR="${XDG_DATA_HOME:-${HOME}/.config/nvim}/"
 

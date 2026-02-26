@@ -9,7 +9,7 @@ alias lg="lazygit"
 
 alias logout="loginctl terminate-user ${USER}"
 
-alias git-log="git log --reflog --oneline --parents --graph"
+alias git-log="git log --reflog --oneline --parents --graph --date=local"
 
 tmuxcd() {
 	tmux new -s $(basename "$PWD")
