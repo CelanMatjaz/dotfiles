@@ -32,3 +32,5 @@ palette = 12=99c1f1
 palette = 13=dc8add
 palette = 14=93ddc2
 palette = 15=f6f5f4
+
+focus-follows-mouse = true
